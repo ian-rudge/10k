@@ -1,12 +1,12 @@
 module ianmr/10k
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
 	github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be
 	github.com/fatih/color v1.18.0
-	golang.org/x/text v0.4.0
+	golang.org/x/text v0.39.0
 )
 
 require (
